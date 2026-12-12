@@ -9,7 +9,7 @@ class Solution {
             graph.add(new ArrayList<>()); // 안쪽에 빈 리스트까지 선언해놓기
         }
         for(int[]v:vertex){
-            // 양 방향이니까 둘다 저장
+            // 양 방향이니까 둘 다
             graph.get(v[0]).add(v[1]);
             graph.get(v[1]).add(v[0]); 
         }
